@@ -1,0 +1,8 @@
+
+{
+  "name": "Dermaguide AI Precision",
+  "description": "A high-end clinical skin and hair diagnostic tool powered by Gemini AI. Get personalized molecular formulations, routine schedules, and metabolic dietary advice based on visual and behavioral analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
